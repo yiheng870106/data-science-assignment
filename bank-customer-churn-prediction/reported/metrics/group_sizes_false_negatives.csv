@@ -1,0 +1,4 @@
+group,rows
+A: Age <= 40,1626
+B: NumOfProducts == 2,792
+C: IsActiveMember == 1,1092

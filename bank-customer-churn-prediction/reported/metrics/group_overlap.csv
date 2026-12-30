@@ -1,0 +1,9 @@
+intersection,overlap_rows,% of A,% of B,% of C,population
+A ∩ B,12914,57.2,76.3,,validation
+A ∩ C,11543,51.1,,69.8,validation
+B ∩ C,9080,,53.6,54.9,validation
+A ∩ B ∩ C,6759,29.9,39.9,40.9,validation
+A ∩ B,428,26.3,54.0,,false_negatives
+A ∩ C,678,41.7,,62.1,false_negatives
+B ∩ C,330,,41.7,30.2,false_negatives
+A ∩ B ∩ C,148,9.1,18.7,13.6,false_negatives
